@@ -97,6 +97,31 @@
           </div>
         </div>
       </div>
+
+      <div class="mt-4">
+        <h3 class="section-title h5 mb-3">Galeri Foto</h3>
+        <div class="photo-gallery">
+          <div class="photo-card" onclick="openLightbox(0)">
+            <img src="assets/images/Screenshot 2026-08-06 111203.png" alt="Foto 1">
+          </div>
+          <div class="photo-card" onclick="openLightbox(1)">
+            <img src="assets/images/Screenshot 2026-08-06 111216.png" alt="Foto 2">
+          </div>
+          <div class="photo-card" onclick="openLightbox(2)">
+            <img src="assets/images/Screenshot 2026-08-06 111249.png" alt="Foto 3">
+          </div>
+        </div>
+      </div>
+
+      <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+          <button class="lightbox-close" onclick="closeLightbox()">×</button>
+          <img class="lightbox-img" id="lightbox-img" src="" alt="">
+          <button class="lightbox-nav lightbox-prev" onclick="prevPhoto()">&#10094;</button>
+          <button class="lightbox-nav lightbox-next" onclick="nextPhoto()">&#10095;</button>
+        </div>
+      </div>
+
       <div class="text-center mt-4">
         <button class="btn btn-primary btn-lg" onclick="halo()">Klik Saya</button>
       </div>
