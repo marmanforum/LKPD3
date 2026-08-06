@@ -3,156 +3,119 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Website Sederhana</title>
-  <style>
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-      font-family:Arial, Helvetica, sans-serif;
-    }
-
-    body{
-      background:#f5f5f5;
-      color:#333;
-    }
-
-    header{
-      background:#2563eb;
-      color:white;
-      text-align:center;
-      padding:50px 20px;
-    }
-
-    nav{
-      background:#1e40af;
-      display:flex;
-      justify-content:center;
-      gap:20px;
-      padding:15px;
-    }
-
-    nav a{
-      color:white;
-      text-decoration:none;
-      font-weight:bold;
-    }
-
-    nav a:hover{
-      color:#ffd700;
-    }
-
-    section{
-      max-width:900px;
-      margin:30px auto;
-      background:white;
-      padding:25px;
-      border-radius:10px;
-      box-shadow:0 5px 10px rgba(0,0,0,.1);
-    }
-
-    h2{
-      color:#2563eb;
-      margin-bottom:15px;
-    }
-
-    .project{
-      background:#eef4ff;
-      padding:15px;
-      margin-top:15px;
-      border-left:5px solid #2563eb;
-      border-radius:5px;
-    }
-
-    footer{
-      text-align:center;
-      background:#2563eb;
-      color:white;
-      padding:20px;
-      margin-top:30px;
-    }
-
-    button{
-      margin-top:15px;
-      background:#2563eb;
-      color:white;
-      border:none;
-      padding:10px 20px;
-      border-radius:5px;
-      cursor:pointer;
-    }
-
-    button:hover{
-      background:#1e40af;
-    }
-  </style>
+  <title>Profil Modern Arman</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background: rgba(17, 24, 39, 0.92);">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Arman Portfolio</a>
+      <div class="d-flex gap-3">
+        <a class="nav-link text-white" href="#tentang">Tentang</a>
+        <a class="nav-link text-white" href="#projek">Projek</a>
+        <a class="nav-link text-white" href="#kontak">Kontak</a>
+      </div>
+    </div>
+  </nav>
 
-<header>
-  <h1>Halo, Ini apayah</h1>
-  <p>Refleksi Ajee Yee</p>
-</header>
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="badge bg-light text-dark mb-3">✨ Profil Pribadi</span>
+          <h1 class="display-5 fw-bold">Halo, Saya Arman</h1>
+          <p class="lead">Saya senang belajar teknologi, membangun ide sederhana menjadi sesuatu yang lebih menarik, dan terus berkembang lewat setiap proyek.</p>
+          <div class="d-flex flex-wrap gap-2 mt-3">
+            <a href="#projek" class="btn btn-light btn-lg">Lihat Projek</a>
+            <a href="#kontak" class="btn btn-outline-light btn-lg">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="hero-card p-4 rounded-4 shadow-lg">
+            <h3 class="fw-bold mb-3">Kenapa branch penting?</h3>
+            <p class="mb-3">Branch membantu kita bekerja aman, memisahkan fitur, dan menjaga kode utama tetap stabil saat ada perubahan.</p>
+            <ul class="list-unstyled mb-0">
+              <li>• Lebih aman saat mengembangkan fitur</li>
+              <li>• Mudah mengelola perubahan</li>
+              <li>• Cocok untuk kolaborasi tim</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
 
-<nav>
-  <a href="#tentang">Tentang</a>
-  <a href="#projek">Projek</a>
-  <a href="#kontak">Kontak</a>
-</nav>
+  <main class="container py-5">
+    <section id="tentang" class="mb-5">
+      <h2 class="section-title mb-4">Tentang Saya</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm card-hover">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">1. Mengapa branch diperlukan?</h5>
+              <p class="card-text">Branch diperlukan untuk memisahkan pekerjaan dari kode utama sehingga perubahan dapat dilakukan tanpa mengganggu proyek yang sedang berjalan.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm card-hover">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">2. Keuntungan branch</h5>
+              <p class="card-text">Kode utama menjadi lebih aman, perubahan lebih mudah dikelola, dan kesalahan bisa diperbaiki tanpa merusak proyek inti.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm card-hover">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">3. Kapan membuat branch?</h5>
+              <p class="card-text">Branch baru sebaiknya dibuat saat ingin menambah fitur, memperbaiki bug, atau mencoba ide yang berbeda.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section id="tentang">
-  <h2>Tentang Saya</h2>
+    <section id="projek" class="mb-5">
+      <h2 class="section-title mb-4">Projek Favorit</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 border-0 shadow-sm card-hover">
+            <div class="card-body">
+              <h5 class="fw-bold">Kalkulator Sederhana</h5>
+              <p class="text-muted">Aplikasi kalkulator yang mudah dipahami dan cocok untuk belajar interaksi dasar antarmuka.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 border-0 shadow-sm card-hover">
+            <div class="card-body">
+              <h5 class="fw-bold">Website Sekolah</h5>
+              <p class="text-muted">Website informasi sekolah dengan nuansa yang lebih rapi, modern, dan responsif untuk berbagai perangkat.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <button class="btn btn-primary btn-lg" onclick="halo()">Klik Saya</button>
+      </div>
+    </section>
 
-<h3>1. Mengapa branch diperlukan?</h3>
-<p>
-Branch diperlukan untuk memisahkan pekerjaan dari kode utama (main).
-Dengan branch, developer bisa membuat atau mengubah fitur tanpa mengganggu kode yang sudah berjalan.
-</p>
+    <section id="kontak">
+      <div class="card border-0 shadow-sm p-4">
+        <h2 class="section-title mb-3">Kontak</h2>
+        <p class="mb-2"><strong>Email:</strong> marmanramdhan09@gmail.com</p>
+        <p class="mb-2"><strong>GitHub:</strong> github.com/marmanforum</p>
+        <p class="mb-0"><strong>Status:</strong> Siap belajar dan terus berinovasi.</p>
+      </div>
+    </section>
+  </main>
 
-<h3>2. Apa keuntungan bekerja pada branch dibanding langsung di main?</h3>
-<p>
-Keuntungannya adalah kode utama lebih aman, perubahan lebih mudah dikelola,
-dan jika terjadi kesalahan bisa diperbaiki tanpa merusak proyek utama.
-</p>
+  <footer class="footer text-center">
+    <p class="mb-0">© 2026 Arman. Dibuat dengan desain modern dan penuh semangat.</p>
+  </footer>
 
-<h3>3. Kapan sebaiknya membuat branch baru?</h3>
-<p>
-Branch baru dibuat ketika ingin menambahkan fitur baru, memperbaiki bug,
-mencoba perubahan tertentu, atau mengerjakan bagian proyek yang berbeda.
-</p>
-</section>
-
-<section id="projek">
-  <h2>Projek</h2>
-
-  <div class="project">
-    <h3>Kalkulator Sederhana</h3>
-    <p>Aplikasi kalkulator menggunakan HTML, CSS, dan JavaScript.</p>
-  </div>
-
-  <div class="project">
-    <h3>Website Sekolah</h3>
-    <p>Website informasi sekolah dengan desain responsif.</p>
-  </div>
-
-  <button onclick="halo()">Klik Saya</button>
-</section>
-
-<section id="kontak">
-  <h2>Kontak</h2>
-  <p>Email : marmanramdhan09@gmail.com</p>
-  <p>GitHub : github.com/marmanforum</p>
-</section>
-
-<footer>
-  <p>&copy; 2026 Arman. Dibuat dengan ❤️ menggunakan HTML, CSS & JavaScript.</p>
-</footer>
-
-<script>
-function halo(){
-    alert("Terima kasih sudah mengunjungi website saya!");
-}
-</script>
-
+  <script src="script.js"></script>
 </body>
 </html>
