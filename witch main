@@ -1,0 +1,65 @@
+[1mdiff --git a/index.html b/profil.html[m
+[1msimilarity index 74%[m
+[1mrename from index.html[m
+[1mrename to profil.html[m
+[1mindex d973413..f9a7fde 100644[m
+[1m--- a/index.html[m
+[1m+++ b/profil.html[m
+[36m@@ -3,7 +3,7 @@[m
+ <head>[m
+   <meta charset="UTF-8">[m
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">[m
+[31m-  <title>Portofolio Saya</title>[m
+[32m+[m[32m  <title>Website Sederhana</title>[m
+   <style>[m
+     *{[m
+       margin:0;[m
+[36m@@ -90,8 +90,8 @@[m
+ <body>[m
+ [m
+ <header>[m
+[31m-  <h1>Halo, Saya Arman 👋</h1>[m
+[31m-  <p>Pelajar | Web Developer Pemula</p>[m
+[32m+[m[32m  <h1>Halo, Ini apayah</h1>[m
+[32m+[m[32m  <p>Refleksi Ajee Yee</p>[m
+ </header>[m
+ [m
+ <nav>[m
+[36m@@ -102,10 +102,24 @@[m
+ [m
+ <section id="tentang">[m
+   <h2>Tentang Saya</h2>[m
+[31m-  <p>[m
+[31m-    Saya sedang belajar HTML, CSS, JavaScript, dan GitHub.[m
+[31m-    Website ini dibuat sebagai latihan membuat tampilan web sederhana.[m
+[31m-  </p>[m
+[32m+[m
+[32m+[m[32m<h3>1. Mengapa branch diperlukan?</h3>[m
+[32m+[m[32m<p>[m
+[32m+[m[32mBranch diperlukan untuk memisahkan pekerjaan dari kode utama (main).[m
+[32m+[m[32mDengan branch, developer bisa membuat atau mengubah fitur tanpa mengganggu kode yang sudah berjalan.[m
+[32m+[m[32m</p>[m
+[32m+[m
+[32m+[m[32m<h3>2. Apa keuntungan bekerja pada branch dibanding langsung di main?</h3>[m
+[32m+[m[32m<p>[m
+[32m+[m[32mKeuntungannya adalah kode utama lebih aman, perubahan lebih mudah dikelola,[m
+[32m+[m[32mdan jika terjadi kesalahan bisa diperbaiki tanpa merusak proyek utama.[m
+[32m+[m[32m</p>[m
+[32m+[m
+[32m+[m[32m<h3>3. Kapan sebaiknya membuat branch baru?</h3>[m
+[32m+[m[32m<p>[m
+[32m+[m[32mBranch baru dibuat ketika ingin menambahkan fitur baru, memperbaiki bug,[m
+[32m+[m[32mmencoba perubahan tertentu, atau mengerjakan bagian proyek yang berbeda.[m
+[32m+[m[32m</p>[m
+ </section>[m
+ [m
+ <section id="projek">[m
+[36m@@ -126,7 +140,7 @@[m
+ [m
+ <section id="kontak">[m
+   <h2>Kontak</h2>[m
+[31m-  <p>Email : arman@example.com</p>[m
+[32m+[m[32m  <p>Email : marmanramdhan09@gmail.com</p>[m
+   <p>GitHub : github.com/marmanforum</p>[m
+ </section>[m
+ [m
