@@ -8,3 +8,7 @@ Keuntungan bekerja pada branch adalah pekerjaan menjadi lebih aman dan terorgani
 
 3. Kapan sebaiknya membuat branch baru?
 Branch baru sebaiknya dibuat ketika ingin menambahkan fitur baru, memperbaiki bug, melakukan eksperimen, atau mengubah bagian tertentu dari proyek. Dengan begitu, perubahan dapat diperiksa terlebih dahulu sebelum digabungkan ke branch `main`.
+
+Challange Ke 4:
+branch main: hanya tampilan profile.html yang di dalamnya hanya memiliki tampilan yang sederhana
+Branch fitur-profile: memiliki 4 file: profile.html script.js style.css README.md, yang berisi tampilan yang di ubah dan beberapa informasi di file nya, menambahkan foto dan tampilan baru
